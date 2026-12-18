@@ -9,6 +9,7 @@ import ClickEvent from './ClickEventsExample';
 import HandlingInputChanges from './HandlingInputChanges';
 import InteractiveComponent from './InteractiveComponent';
 import ConditionalRendering from './ConditionalRendering';
+import TodoList from './InteractiveTodo';
 import UseEffectCounter from './UseEffectCounter';
 import FetchDataExample from './FetchData';
 
@@ -51,7 +52,7 @@ createRoot(document.getElementById('root')).render(
           <Route path="/state-array" element={<UseStateArrayExample />} />
           <Route path="/click" element={<ClickEvent />} />
           <Route path="/input" element={<HandlingInputChanges />} />
-          <Route path="/interactive" element={<InteractiveComponent />} />
+          <Route path="/interactive" element={<TodoList />} />
           <Route path="/conditional" element={<ConditionalRendering />} />
           <Route path="/effect" element={<UseEffectCounter />} />
           <Route path="/fetch" element={<FetchDataExample />} />
